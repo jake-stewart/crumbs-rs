@@ -1,0 +1,13 @@
+[package]
+name = "crumbs"
+version = "0.1.0"
+edition = "2021"
+description = "Attach a trail of context messages to errors via attribute macros."
+license = "MIT"
+repository = "https://github.com/jake-stewart/crumbs-rs"
+readme = "readme.md"
+keywords = ["error", "context", "result", "trail", "crumbs"]
+categories = ["rust-patterns"]
+
+[dependencies]
+crumbs_macro = "0.1.0"

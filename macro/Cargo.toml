@@ -1,0 +1,16 @@
+[package]
+name = "crumbs_macro"
+version = "0.1.0"
+edition = "2021"
+description = "Attribute macros for the crumbs error-context crate."
+license = "MIT"
+repository = "https://github.com/jake-stewart/crumbs-rs"
+keywords = ["error", "context", "macro", "attribute", "crumbs"]
+categories = ["rust-patterns"]
+
+[lib]
+proc-macro = true
+
+[dependencies]
+syn = { version = "2", features = ["full"] }
+quote = "1"
